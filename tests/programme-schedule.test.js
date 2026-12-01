@@ -15,10 +15,10 @@ test("uses three accessible programme tabs", () => {
   for (const label of ["Day 1", "Day 2", "Day 3"]) assert.ok(published.includes(`>${label}</label>`));
 });
 
-test("matches the 17 November Day 1 schedule", () => {
+test("matches the 2 December Day 1 schedule", () => {
   const dayOne = [
     "8.00 a.m.–9.00 a.m.", "9.30 a.m.–9.40 a.m.", "9.40 a.m.–9.50 a.m.", "9.50 a.m.–10.10 a.m.",
-    "10.15 a.m.–10.45 a.m.", "10.45 a.m.–12.00 p.m.", "12.00 p.m.–2.00 p.m.", "2.00 p.m.–2.30 p.m.",
+    "9.15 a.m.", "10.15 a.m.", "10.15 a.m.–10.45 a.m.", "10.45 a.m.–12.00 p.m.", "12.00 p.m.–2.00 p.m.", "2.00 p.m.–2.30 p.m.",
     "2.30 p.m.–3.15 p.m.", "3.15 p.m.–3.30 p.m.", "3.30 p.m.–4.45 p.m.", "4.45 p.m.–5.00 p.m.",
   ];
   for (const time of dayOne) assert.ok(published.includes(`<time>${time}</time>`), `Missing Day 1 time ${time}`);
@@ -30,7 +30,7 @@ test("matches the 17 November Day 1 schedule", () => {
   for (const page of [source, published]) {
     assert.match(page, /Strategic Partnership &amp; Appreciation Ceremony/);
   }
-  assert.doesNotMatch(published, /9\.30 a\.m\.–9\.40 a\.m\.|9\.40 a\.m\.–10\.00 a\.m\.|10\.00 a\.m\.–10\.30 a\.m\.|10\.30 a\.m\.–11\.15 a\.m\./);
+  assert.doesNotMatch(published, /9\.00 a\.m\.–9\.10 a\.m\.|9\.30 a\.m\.–10\.15 a\.m\./);
 });
 
 test("matches the 17 November Day 2 and Day 3 schedule", () => {
@@ -51,7 +51,7 @@ test("uses the canonical speaker and leadership title formats", () => {
   const names = [
     "Prof. Dato’ Dr. Nik Maheran Nik Muhammad", "Prof. Dato’ Dr. Ansary Ahmed", "Y.B. Tuan Akmal Nasrullah Mohd Nasir",
     "Prof. Emeritus Datuk Ts. Ir. Dr. Siti Hamisah Binti Tapsir, FASc", "Adj. Prof. Dr. Behrang “Hani” Parhizkar",
-    "Dr. Pietro Borsano", "Prof. Dato’ Dr. Noor Azizi Ismail", "Dato’ Dr. Kamarul A Muhamed",
+    "Dr. Prakash Christiansen", "Prof. Dato’ Dr. Noor Azizi Ismail", "Dato’ Dr. Kamarul A Muhamed",
     "Adjunct Professor Dr. Kamarul Hisham Baginda, FCMI", "Prof. Dr. Noor Raihan Ab. Hamid", "Ts. Zehan Teoh",
     "Prof. Ts. Dr. Visweswara Rao Pasupuleti, FAPAS, FMSA, FIAAM", "Dr. Janeth Emanuel Kigobe",
   ];
@@ -98,13 +98,13 @@ test("shows every named agenda participant with a dot and parenthesised role and
     "Y.B. Tuan Akmal Nasrullah Mohd Nasir", "H.E. SHIKATA Noriyuki", "H.E. Dr. KAROMIDIN GADOEV",
     "H.E. Jodi Robinson", "Ambassador Dato’ Aminahtun Karim", "Maki Katsuno-Hayashikawa",
     "Prof. Emeritus Datuk Ts. Ir. Dr. Siti Hamisah Binti Tapsir, FASc", "Sam Majid", "Adj. Prof. Dr. Behrang “Hani” Parhizkar",
-    "Dr. Pietro Borsano", "Dato’ Satinah Syed Saleh FCMI", "Prof. Dato’ Dr. Noor Azizi Ismail",
+    "Dr. Prakash Christiansen", "Dato’ Satinah Syed Saleh FCMI", "Prof. Dato’ Dr. Noor Azizi Ismail",
     "Norman Matthieu Vanhaecke", "Dato’ Dr. Kamarul A Muhamed", "Jonathan Chong",
     "Adjunct Professor Dr. Kamarul Hisham Baginda, FCMI", "Afiq Rashid", "Andrew Khoo",
     "Prof. Dr. Noor Raihan Ab. Hamid", "Ts. Zehan Teoh",
     "Prof. Ts. Dr. Visweswara Rao Pasupuleti, FAPAS, FMSA, FIAAM", "Dr. Dessy Aliandrina",
     "Dr. Janeth Emanuel Kigobe", "Dato’ Seri Rosman Mohamed", "Dato’ Shamsuddin Mohd Mahayidin",
-    "Dato’ Lau Wai Cheng", "Dato’ Mohd Zamri Bin Zainul Abidin", "His Highness The Raja Muda of Selangor Tengku Amir Shah ibni Sultan Sharafuddin Idris Shah Alhaj",
+    "Dato’ Lau Wai Cheng", "TPj Galan anak Ngadit", "His Highness The Raja Muda of Selangor Tengku Amir Shah ibni Sultan Sharafuddin Idris Shah Alhaj",
   ];
   for (const page of [source, published]) {
     for (const name of names) {
