@@ -17,13 +17,13 @@ test("uses three accessible programme tabs", () => {
 
 test("matches the 17 November Day 1 schedule", () => {
   const dayOne = [
-    "8.00 a.m.–9.00 a.m.", "9.00 a.m.–9.10 a.m.", "9.10 a.m.–9.30 a.m.", "9.30 a.m.–10.15 a.m.",
+    "8.00 a.m.–9.00 a.m.", "9.30 a.m.–9.40 a.m.", "9.40 a.m.–9.50 a.m.", "9.50 a.m.–10.10 a.m.",
     "10.15 a.m.–10.45 a.m.", "10.45 a.m.–12.00 p.m.", "12.00 p.m.–2.00 p.m.", "2.00 p.m.–2.30 p.m.",
     "2.30 p.m.–3.15 p.m.", "3.15 p.m.–3.30 p.m.", "3.30 p.m.–4.45 p.m.", "4.45 p.m.–5.00 p.m.",
   ];
   for (const time of dayOne) assert.ok(published.includes(`<time>${time}</time>`), `Missing Day 1 time ${time}`);
   for (const item of [
-    "Keynote Session 1", "Y.B. Tuan Akmal Nasrullah Mohd Nasir", "Tour of Exhibition &amp; Coffee Break",
+    "Keynote Session 1", "Y.B. Tuan Akmal Nasrullah Mohd Nasir", "Exhibition Tour",
     "Royal Opening Ceremony and Official Luncheon", "Royal Opening Address",
     "Prayer Break", "Keynote Session 2", "Maki Katsuno-Hayashikawa", "Forum 2",
   ]) assert.ok(published.includes(item), `Missing Day 1 item ${item}`);
@@ -42,7 +42,7 @@ test("matches the 17 November Day 2 and Day 3 schedule", () => {
     'id="keynote-session-4"><time>9.00 a.m.–9.45 a.m.</time>',
     "Integrity &amp; Governance: Building Trust for a Sustainable and AI-Driven Future",
     "Strategic Networking &amp; Partnership Ceremony",
-    "Conference Resolutions &amp; Closing",
+    "Conference Closing",
   ]) assert.ok(published.includes(item), `Missing schedule item ${item}`);
   assert.doesNotMatch(published, /AiSED 2026 Gala &amp; Appreciation Dinner/);
 });

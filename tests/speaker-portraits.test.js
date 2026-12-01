@@ -13,7 +13,7 @@ test("adds the two agenda-listed keynote speakers with supplied local portraits"
     {
       asset: "assets/yb-tuan-akmal-nasrullah-mohd-nasir.png",
       name: "Y.B. Tuan Akmal Nasrullah Mohd Nasir",
-      date: "2 Dec 26 (Wed) · 9.30 a.m.–10.15 a.m.",
+      date: "2 Dec 26 (Wed) · 9.50 a.m.–10.10 a.m.",
       session: "Keynote Session 1",
       anchor: "keynote-session-1",
       title: "AI for Humanity: Shaping Sustainable and Inclusive Futures in the Age of Intelligent Transformation",
