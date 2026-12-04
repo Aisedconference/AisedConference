@@ -19,7 +19,7 @@
       <a href="home/#conference-overview">Home</a>
       <a href="programme/#conference-agenda">Conference Schedule</a>
       <a href="speakers/#featured-speakers">Speakers</a>
-      <a class="nav-register-cta" href="registration/#registration-options">Registration</a>
+
       <div class="nav-group">
         <button class="nav-parent" type="button" aria-haspopup="true" aria-expanded="false">More Info</button>
         <div class="nav-dropdown" aria-label="More information submenu">
@@ -43,7 +43,7 @@
           <span>Selangor International Trade Centre (SITC) (Previously known as SACC)</span>
         </div>
         <div class="hero-actions">
-          <a class="primary-button" href="registration/">Registration</a>
+
           <a class="secondary-button" href="programme/">Conference Schedule</a>
           <a class="secondary-button" href="submission/">Paper Submission</a>
           <a class="secondary-button" href="leadership/">Committee Members</a>
@@ -63,7 +63,7 @@
     </section>
 
     <div class="announcement-strip" aria-label="Conference announcement">
-      <span>Registration routes are now open by category.</span>
+      <span>Conference registration is closed.</span>
       <span>Speaker and paper submissions are invited.</span>
       <span>Partnership opportunities are available.</span>
       <span>AiSED International Conference 2026.</span>
@@ -187,9 +187,6 @@
         <button class="susan-arrow susan-arrow-prev" type="button" aria-label="Show previous pricing option">&#8592;</button>
         <button class="susan-arrow susan-arrow-next" type="button" aria-label="Show next pricing option">&#8594;</button>
       </div>
-      <div class="section-actions registration-cta">
-        <a class="primary-button" data-registration-cta href="registration/?category=participants&amp;type=General%20Admission">Register Now</a>
-      </div>
     </section>
 
     <section class="section alt">
@@ -249,7 +246,7 @@
       </div>
       <div>
         <strong>Participate</strong>
-        <a href="registration/">Registration</a>
+
         <a href="submission/">Paper Submission</a>
         <a href="payment/">Payment Method</a>
       </div>
@@ -265,7 +262,6 @@
     (() => {
       const carousel = document.querySelector('.registration-fee-grid');
       const cards = [...document.querySelectorAll('.registration-fee-card')];
-      const cta = document.querySelector('[data-registration-cta]');
       const benefits = document.querySelector('.registration-benefit-list');
       const previousButton = document.querySelector('.susan-arrow-prev');
       const nextButton = document.querySelector('.susan-arrow-next');
@@ -311,14 +307,6 @@
       let dragged = false;
       const DRAG_THRESHOLD = 42;
 
-      const updateCta = () => {
-        if (!cta) return;
-        const type = cards[activeIndex].dataset.registrationType;
-        cta.href = type === 'Presenter'
-          ? 'registration/?category=call-papers&subsection=Academics%20%2F%20Entrepreneurs%20%2F%20Others&type=Presenter'
-          : `registration/?category=participants&type=${encodeURIComponent(type)}`;
-      };
-
       const render = () => {
         cards.forEach((card, index) => {
           card.className = card.className.replace(/ susan-pos-\d+/g, '');
@@ -336,7 +324,6 @@
           }));
           cards[activeIndex].append(benefits);
         }
-        updateCta();
       };
 
       const rotateTo = (index) => {
