@@ -84,7 +84,7 @@ test("shows dot-bulleted panellists and moderators in every forum", () => {
       const moderator = forum.match(/<span class="forum-list-label">Moderator<\/span><ul class="agenda-person-list" aria-label="Moderator">([\s\S]*?)<\/ul>/);
       assert.ok(panellists, `Forum ${index + 1} must show its panellists as bullet points`);
       assert.ok(moderator, `Forum ${index + 1} must show its moderator as a bullet point`);
-      assert.equal((panellists[1].match(/<li>/g) || []).length, index === 0 ? 3 : 4);
+      assert.equal((panellists[1].match(/<li>/g) || []).length, [3, 4, 3, 4][index]);
       assert.equal((moderator[1].match(/<li>/g) || []).length, 1);
     }
     assert.doesNotMatch(page, /\(TBC\)|Datuk Sikh Shamsul Ibrahim Sikh Abdul Majid/);
@@ -99,7 +99,7 @@ test("shows every named agenda participant with a dot and parenthesised role and
     "H.E. Jodi Robinson", "Ambassador Dato’ Aminahtun Karim", "Maki Katsuno-Hayashikawa",
     "Prof. Emeritus Datuk Ts. Ir. Dr. Siti Hamisah Binti Tapsir, FASc", "Sam Majid", "Adj. Prof. Dr. Behrang “Hani” Parhizkar",
     "Dr. Prakash Christiansen", "Dato’ Satinah Syed Saleh FCMI", "Prof. Dato’ Dr. Noor Azizi Ismail",
-    "Norman Matthieu Vanhaecke", "Dato’ Dr. Kamarul A Muhamed", "Jonathan Chong",
+    "Norman Matthieu Vanhaecke", "Dato’ Dr. Kamarul A Muhamed",
     "Adjunct Professor Dr. Kamarul Hisham Baginda, FCMI", "Afiq Rashid", "Andrew Khoo",
     "Prof. Dr. Noor Raihan Ab. Hamid", "Ts. Zehan Teoh",
     "Prof. Ts. Dr. Visweswara Rao Pasupuleti, FAPAS, FMSA, FIAAM", "Dr. Dessy Aliandrina",

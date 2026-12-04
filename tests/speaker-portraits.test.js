@@ -110,7 +110,7 @@ test("provides concise background summaries for every other non-Royal speaker", 
     "H.E. Dr. KAROMIDIN GADOEV", "Dato' Satinah Syed Saleh FCMI", "Sam Majid",
     "Adj. Prof. Dr. Behrang “Hani” Parhizkar", "Dr. Prakash Christiansen",
     "Prof. Emeritus Datuk Ts. Ir. Dr. Siti Hamisah Binti Tapsir, FASc", "Prof. Dato’ Dr. Noor Azizi bin Ismail",
-    "Dato’ Dr. Kamarul A Muhamed", "Norman Matthieu Vanhaecke", "Jonathan Chong",
+    "Dato’ Dr. Kamarul A Muhamed", "Norman Matthieu Vanhaecke",
     "Dr. Janeth Emanuel Kigobe", "Ts. Zehan Teoh", "Dr. Dessy Aliandrina",
     "Prof. Dr. Noor Raihan Ab. Hamid", "Prof. Ts. Dr. Visweswara Rao Pasupuleti, FAPAS, FMSA, FIAAM",
   ];
