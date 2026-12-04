@@ -1,0 +1,11 @@
+.news-page section[id] { scroll-margin-top: 8rem; }
+.news-grid, .coverage-list { display: grid; gap: 1rem; margin-top: 1.5rem; }
+.news-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.coverage-list { grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; padding: 0; }
+.news-card, .coverage-list li { background: #fffdf9; border: 1px solid #e8dbc0; border-radius: 1rem; min-width: 0; overflow-wrap: anywhere; }
+.news-card { overflow: hidden; }
+.news-card img { display: block; width: 100%; height: auto; aspect-ratio: 600 / 315; object-fit: cover; background: #eee7d8; }
+.news-copy, .coverage-list li { padding: clamp(1rem, 2vw, 1.5rem); }
+.news-page h3 { margin: 0.3rem 0 0.6rem; }
+.news-copy a, .coverage-list a { color: #215739; text-decoration: underline; text-underline-offset: 0.18em; }
+@media (max-width: 760px) { .news-grid, .coverage-list { grid-template-columns: minmax(0, 1fr); } }
