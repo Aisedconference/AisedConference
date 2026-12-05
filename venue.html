@@ -6,13 +6,18 @@
     <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">Menu</button>
     <nav id="main-navigation" aria-label="Main navigation">
       <a href="home/#conference-overview">Home</a>
-      <a href="speakers/#featured-speakers">Speaker Profiles</a>
+      <div class="nav-group">
+        <button class="nav-parent" type="button" aria-haspopup="true" aria-expanded="false">Conference Details</button>
+        <div class="nav-dropdown" aria-label="Conference details submenu">
+          <a href="programme/#conference-agenda">Conference Schedule</a>
+          <a href="speakers/#featured-speakers">Speaker Profiles</a>
+        </div>
+      </div>
       <a href="/news/">News &amp; Post-Event</a>
 
       <div class="nav-group">
         <button class="nav-parent" type="button" aria-haspopup="true" aria-expanded="false">More Info</button>
         <div class="nav-dropdown" aria-label="More information submenu">
-          <a href="programme/#conference-agenda">Conference Schedule</a>
           <a href="exhibitors/">Exhibitors</a>
           <a href="leadership/#conference-leadership">Leadership</a>
         </div>
@@ -35,6 +40,6 @@
     <section class="section alt"><div class="portal-grid"><article class="info-card"><h3>Venue</h3><p>Selangor International Trade Centre (SITC) (Previously known as SACC).</p></article><article class="info-card"><h3>Dates</h3><p>2-4 December 2026.</p></article><article class="info-card"><h3>City</h3><p>Shah Alam, Selangor, Malaysia.</p></article></div></section>
   </main>
   <footer class="footer"><div class="footer-grid"><div><strong>AiSED International Conference 2026</strong><span>For enquiries, please contact info@aisedconference.org</span></div><div><strong>Conference</strong><a href="programme.html">Programme</a><a href="speakers.html">Speakers</a><a href="committee.html">Conference Leadership</a><a href="faq/">Event Day FAQ</a></div><div><strong>Participate</strong><a href="payment.html">Payment Method</a></div><div><strong>Partners</strong><a href="venue.html">Venue</a></div></div></footer>
-  <script src="navigation.js" defer></script>
+  <script src="navigation.js?v=conference-details" defer></script>
 </body>
 </html>

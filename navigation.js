@@ -1,15 +1,20 @@
 (() => {
   const toggle = document.querySelector('.mobile-menu-toggle');
   const nav = document.getElementById('main-navigation');
-  const moreInfo = nav?.querySelector('.nav-parent');
-  const group = nav?.querySelector('.nav-group');
-  if (!toggle || !nav || !moreInfo || !group) return;
+  if (!toggle || !nav) return;
+  const menus = [...nav.querySelectorAll('.nav-group')].flatMap((group) => {
+    const button = group.querySelector('.nav-parent');
+    return button ? [{ group, button }] : [];
+  });
+  const setExpanded = ({ group, button }, expanded) => {
+    group.classList.toggle('mobile-submenu-open', expanded);
+    button.setAttribute('aria-expanded', String(expanded));
+  };
 
   const closeMenu = () => {
     nav.classList.remove('mobile-nav-open');
     toggle.setAttribute('aria-expanded', 'false');
-    group.classList.remove('mobile-submenu-open');
-    moreInfo.setAttribute('aria-expanded', 'false');
+    menus.forEach((menu) => setExpanded(menu, false));
   };
 
   toggle.addEventListener('click', () => {
@@ -19,10 +24,11 @@
     if (!opening) closeMenu();
   });
 
-  moreInfo.addEventListener('click', () => {
-    const opening = moreInfo.getAttribute('aria-expanded') !== 'true';
-    moreInfo.setAttribute('aria-expanded', String(opening));
-    group.classList.toggle('mobile-submenu-open', opening);
+  menus.forEach((menu) => {
+    menu.button.addEventListener('click', () => {
+      const opening = menu.button.getAttribute('aria-expanded') !== 'true';
+      menus.forEach((item) => setExpanded(item, item === menu && opening));
+    });
   });
 
   nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
