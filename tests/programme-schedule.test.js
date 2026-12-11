@@ -23,7 +23,7 @@ test("matches the 2 December Day 1 schedule", () => {
   ];
   for (const time of dayOne) assert.ok(published.includes(`<time>${time}</time>`), `Missing Day 1 time ${time}`);
   for (const item of [
-    "Keynote Session 1", "Y.B. Tuan Akmal Nasrullah Mohd Nasir", "Exhibition Tour",
+    "Keynote Session 1", "YB Tuan Haji Akmal Nasrullah bin Haji Mohd Nasir", "Exhibition Tour",
     "Royal Opening Ceremony and Official Luncheon", "Royal Opening Address",
     "Prayer Break", "Keynote Session 2", "Maki Katsuno-Hayashikawa", "Forum 2",
   ]) assert.ok(published.includes(item), `Missing Day 1 item ${item}`);
@@ -49,7 +49,7 @@ test("matches the 17 November Day 2 and Day 3 schedule", () => {
 
 test("uses the canonical speaker and leadership title formats", () => {
   const names = [
-    "Prof. Dato’ Dr. Nik Maheran Nik Muhammad", "Prof. Dato’ Dr. Ansary Ahmed", "Y.B. Tuan Akmal Nasrullah Mohd Nasir",
+    "Prof. Dato’ Dr. Nik Maheran Nik Muhammad", "Prof. Dato’ Dr. Ansary Ahmed", "YB Tuan Haji Akmal Nasrullah bin Haji Mohd Nasir",
     "Prof. Emeritus Datuk Ts. Ir. Dr. Siti Hamisah Binti Tapsir, FASc", "Adj. Prof. Dr. Behrang “Hani” Parhizkar",
     "Dr. Prakash Christiansen", "Prof. Dato’ Dr. Noor Azizi Ismail", "Dato’ Dr. Kamarul A Muhamed",
     "Adjunct Professor Dr. Kamarul Hisham Baginda, FCMI", "Prof. Dr. Noor Raihan Ab. Hamid", "Ts. Zehan Teoh",
@@ -60,7 +60,7 @@ test("uses the canonical speaker and leadership title formats", () => {
 });
 
 test("keeps the direct and directory programme routes in sync", () => {
-  for (const item of ["Y.B. Tuan Akmal Nasrullah Mohd Nasir", "Maki Katsuno-Hayashikawa", "Royal Opening Ceremony and Official Luncheon"]) {
+  for (const item of ["YB Tuan Haji Akmal Nasrullah bin Haji Mohd Nasir", "Maki Katsuno-Hayashikawa", "Royal Opening Ceremony and Official Luncheon"]) {
     assert.ok(source.includes(item), `Direct programme route is missing ${item}`);
     assert.ok(published.includes(item), `Directory programme route is missing ${item}`);
   }
@@ -95,7 +95,7 @@ test("shows dot-bulleted panellists and moderators in every forum", () => {
 test("shows every named agenda participant with a dot and parenthesised role and organisation", () => {
   const names = [
     "Prof. Dato’ Dr. Nik Maheran Nik Muhammad", "Prof. Dato’ Dr. Ansary Ahmed", "Dato’ Steve Cheah",
-    "Y.B. Tuan Akmal Nasrullah Mohd Nasir", "H.E. SHIKATA Noriyuki", "H.E. Dr. KAROMIDIN GADOEV",
+    "YB Tuan Haji Akmal Nasrullah bin Haji Mohd Nasir", "H.E. SHIKATA Noriyuki", "H.E. Dr. KAROMIDIN GADOEV",
     "H.E. Jodi Robinson", "Ambassador Dato’ Aminahtun Karim", "Maki Katsuno-Hayashikawa",
     "Prof. Emeritus Datuk Ts. Ir. Dr. Siti Hamisah Binti Tapsir, FASc", "Sam Majid", "Adj. Prof. Dr. Behrang “Hani” Parhizkar",
     "Dr. Prakash Christiansen", "Dato’ Satinah Syed Saleh FCMI", "Prof. Dato’ Dr. Noor Azizi Ismail",

@@ -12,7 +12,7 @@ test("adds the two agenda-listed keynote speakers with supplied local portraits"
   const keynotes = [
     {
       asset: "assets/yb-tuan-akmal-nasrullah-mohd-nasir.png",
-      name: "Y.B. Tuan Akmal Nasrullah Mohd Nasir",
+      name: "YB Tuan Haji Akmal Nasrullah bin Haji Mohd Nasir",
       date: "2 Dec 26 (Wed) · 9.50 a.m.–10.10 a.m.",
       session: "Keynote Session 1",
       anchor: "keynote-session-1",
@@ -105,7 +105,7 @@ test("provides a concise professional background for Dr. Kamarul Hisham Baginda 
 test("provides concise background summaries for every other non-Royal speaker", () => {
   const speakers = [
     "Dato’ Steve Cheah", "Prof. Dato’ Dr. Ansary Ahmed", "Prof. Dato’ Dr. Nik Maheran Nik Muhammad",
-    "Y.B. Tuan Akmal Nasrullah Mohd Nasir", "Maki Katsuno-Hayashikawa", "Andrew Khoo",
+    "YB Tuan Haji Akmal Nasrullah bin Haji Mohd Nasir", "Maki Katsuno-Hayashikawa", "Andrew Khoo",
     "Ambassador Dato’ Aminahtun Karim", "H.E. SHIKATA Noriyuki", "H.E. Jodi Robinson",
     "H.E. Dr. KAROMIDIN GADOEV", "Dato' Satinah Syed Saleh FCMI", "Sam Majid",
     "Adj. Prof. Dr. Behrang “Hani” Parhizkar", "Dr. Prakash Christiansen",
