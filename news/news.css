@@ -4,8 +4,7 @@
 .participation-block h2 { margin: 0 0 1.25rem; color: inherit; font-size: clamp(1.15rem, 2vw, 1.55rem); line-height: 1.25; }
 .participation-number { display: block; margin: .25rem 0; font: 700 clamp(3.75rem, 8vw, 6rem)/1 Georgia, serif; }
 .participation-label { display: block; }
-.participation-flags { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: .85rem .3rem; padding: 0; margin: 0; list-style: none; font-size: clamp(1.1rem, 3vw, 2rem); }
-@media (max-width: 420px) { .participation-flags { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.participation-flags { display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); justify-items: center; row-gap: clamp(.45rem, 2vw, .85rem); padding: 0; margin: 0; list-style: none; font-size: clamp(.75rem, 4vw, 2rem); line-height: 1.25; }
 .news-grid, .coverage-list { display: grid; gap: 1rem; margin-top: 1.5rem; }
 .news-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .coverage-list { grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; padding: 0; }
