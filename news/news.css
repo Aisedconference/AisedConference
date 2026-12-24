@@ -1,20 +1,19 @@
 .news-page section[id] { scroll-margin-top: 8rem; }
-.impact-intro { max-width: 42rem; }
+.impact-intro { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: clamp(1rem, 4vw, 3rem); align-items: start; padding: clamp(1rem, 4vw, 3rem); background: #fffdf9; border: 1px solid #e8dbc0; border-radius: 1rem; }
 .impact-reach h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
 .impact-intro h2, .impact-number, .impact-subheading { font-family: Georgia, serif; color: #215739; }
 .impact-reach { border-inline-start: 3px solid #a47b3a; padding-inline-start: 1.25rem; }
 .impact-number { font-size: clamp(2rem, 4vw, 3rem); line-height: 1; }
 .impact-reach .impact-number { display: block; margin-bottom: .4rem; }
 .impact-flags, .impact-stats { list-style: none; padding: 0; display: grid; gap: .7rem; }
-.impact-flags { grid-template-columns: repeat(auto-fit, minmax(1.85rem, 1fr)); font-size: 1.4rem; }
-.impact-subheading { border-top: 1px solid #ddd5c4; padding-top: 1.25rem; margin-top: 1.5rem; }
-.impact-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
-.impact-stats li { display: flex; gap: .65rem; align-items: center; font-weight: 700; }
+.impact-flags { grid-template-columns: repeat(auto-fit, minmax(1.85rem, 1fr)); max-width: 22rem; font-size: 1.4rem; }
+.impact-subheading { font-size: clamp(1.5rem, 3vw, 2rem); }
+.impact-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin-bottom: 0; }
+.impact-stats li { display: grid; align-content: start; gap: .5rem; min-width: 0; overflow-wrap: anywhere; font-weight: 700; padding: clamp(.65rem, 2vw, 1.25rem); background: #fbf7ee; border: 1px solid #e8dbc0; border-radius: .75rem; }
 .impact-stats small { display: block; margin-top: .25rem; font-weight: 400; }
 @media (max-width: 760px) {
-  .impact-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .impact-intro { grid-template-columns: minmax(0, 1fr); }
 }
-@media (max-width: 420px) { .impact-stats { grid-template-columns: minmax(0, 1fr); } }
 .news-grid, .coverage-list { display: grid; gap: 1rem; margin-top: 1.5rem; }
 .news-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .coverage-list { grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; padding: 0; }
